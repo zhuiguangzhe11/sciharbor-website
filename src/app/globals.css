@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/**
+ * SciHarbor design tokens — deep-tech startup palette.
+ * White surfaces + navy accents, premium spacing, rounded cards.
+ */
+@theme {
+  /* Brand colors */
+  --color-navy-950: #050d1a;
+  --color-navy-900: #0a1628;
+  --color-navy-800: #0f2744;
+  --color-navy-700: #1e3a5f;
+  --color-navy-600: #2d4a6f;
+  --color-accent: #00b5d8;
+  --color-accent-light: #26c6da;
+  --color-accent-muted: #e0f7fa;
+
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Spacing scale extensions */
+  --spacing-section: 6rem;
+  --spacing-section-sm: 4rem;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px 0 rgb(10 22 40 / 0.06), 0 4px 16px -2px rgb(10 22 40 / 0.08);
+  --shadow-card-hover: 0 8px 30px -4px rgb(10 22 40 / 0.12);
+
+  /* Border radius */
+  --radius-card: 1rem;
+  --radius-button: 0.625rem;
+}
+
+/* Base resets and global typography */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-navy-900 font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent-muted text-navy-900;
+  }
+}
+
+/* Reusable utility patterns */
+@layer utilities {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 md:py-24;
+  }
+
+  .container-narrow {
+    @apply mx-auto max-w-6xl w-full;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(
+      135deg,
+      var(--color-navy-950) 0%,
+      var(--color-navy-800) 50%,
+      var(--color-navy-700) 100%
+    );
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #ffffff 0%, #93c5fd 100%);
+  }
+}

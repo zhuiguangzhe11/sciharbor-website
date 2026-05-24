@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "home": {
+      "title": "面向全球的科研技术服务平台",
+      "description": "赋能科学研究，突破创新壁垒——SciHarbor 提供材料表征、定制硬件、中试放大、科研工程、全球供应链及科学顾问服务。"
+    },
+    "services": {
+      "title": "服务项目",
+      "description": "材料表征与检测、定制科研仪器、中试及工艺放大、科研工程、全球采购及科学顾问——为科研机构与企业提供一体化解决方案。"
+    },
+    "about": {
+      "title": "关于我们",
+      "description": "了解 SciHarbor 如何以一体化科研服务，助力机构加速从实验室发现到产业化的创新进程。"
+    },
+    "projects": {
+      "title": "代表性项目",
+      "description": "涵盖先进原位表征、电化学测试中试工程及基因组与生物分析等核心领域的标杆实践。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "description": "欢迎联系 SciHarbor，洽谈材料表征、中试放大、生物分析及全球供应链等合作需求。"
+    }
+  },
+  "brand": {
+    "name": "SciHarbor",
+    "slogan": "赋能科学研究，突破创新壁垒"
+  },
+  "nav": {
+    "home": "首页",
+    "services": "服务项目",
+    "about": "关于我们",
+    "projects": "项目案例",
+    "contact": "联系我们",
+    "cta": "商务咨询"
+  },
+  "footer": {
+    "tagline": "赋能科学研究，突破创新壁垒",
+    "company": "公司信息",
+    "legal": "法务条款",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "rights": "保留所有权利。"
+  },
+  "language": {
+    "label": "选择语言",
+    "en": "English",
+    "zh": "中文",
+    "fr": "Français",
+    "es": "Español"
+  },
+  "home": {
+    "badge": "科研技术服务平台",
+    "heroTitle": "赋能科学研究，突破创新壁垒",
+    "heroSubtitle": "覆盖材料表征、定制仪器、中试放大、科研工程、全球供应链及科学顾问——SciHarbor 打通从实验室到产业化的关键链路，助您专注创新本身。",
+    "heroCta": "了解服务",
+    "heroSecondary": "查看案例",
+    "stats": {
+      "institutions": "合作机构",
+      "projects": "交付项目",
+      "quality": "质控达标率"
+    },
+    "featuresTitle": "全链条科研服务能力",
+    "featuresSubtitle": "从实验室表征到全球供应链——为研发与产业化提供一体化、可交付的技术支持。",
+    "feature1Title": "材料表征与检测",
+    "feature1Desc": "提供先进分析测试及符合规范的数据报告，支撑研发决策与法规符合性评估。",
+    "feature2Title": "定制科研仪器",
+    "feature2Desc": "依据实验方案定制设计仪器、工装及实验室系统，缩短方法开发与验证周期。",
+    "feature3Title": "中试及工艺放大",
+    "feature3Desc": "依托中试平台与工艺放大能力，推动实验室成果向可重复、可量产的工程化路径转化。",
+    "ctaTitle": "期待与您携手推进下一项突破？",
+    "ctaButton": "联系我们"
+  },
+  "services": {
+    "title": "服务项目",
+    "subtitle": "六大业务板块协同运作，为科研机构与企业提供从表征检测、仪器定制到中试放大、工程实施及全球供应链的一站式服务。",
+    "service1Title": "材料表征与检测",
+    "service1Desc": "提供材料与产品的先进表征、分析检测及符合规范的数据报告，为研发立项、工艺优化及法规符合性提供可靠依据。",
+    "service2Title": "定制科研仪器与硬件",
+    "service2Desc": "承接专用仪器、实验工装及实验室系统的设计、原型开发与制造，精准匹配您的实验方案与操作规程。",
+    "service3Title": "中试及工艺放大",
+    "service3Desc": "建设中试装置、开展工艺放大与技术转移，辅以可行性研究，打通从实验室发现到规模化生产的工程化路径。",
+    "service4Title": "科研工程服务",
+    "service4Desc": "派驻或协同工程团队，承担实验自动化、仪器联机、数据采集及科研平台搭建与集成实施。",
+    "service5Title": "科研供应链与全球采购",
+    "service5Desc": "依托经审核的全球供应商网络与物流体系，高效、合规地采购试剂、耗材及专用设备。",
+    "service6Title": "科学顾问与专业翻译",
+    "service6Desc": "提供实验设计、文献与专利分析等顾问服务，以及面向论文发表与国际合作的专业科技翻译。"
+  },
+  "about": {
+    "title": "关于 SciHarbor",
+    "subtitle": "我们致力于消除科研与产业化之间的技术与资源壁垒。",
+    "missionTitle": "企业使命",
+    "missionDesc": "我们坚信科学研究应不受不必要障碍的束缚。SciHarbor 携手高校、生物医药企业及公共科研机构，提供覆盖「实验室—中试—产业化」的一体化技术服务。",
+    "valuesTitle": "核心价值观",
+    "value1Title": "科学严谨",
+    "value1Desc": "可重复性、数据可追溯性及方法学规范性，是我们一切交付物的基本准则。",
+    "value2Title": "工程卓越",
+    "value2Desc": "以系统化工程方法论保障项目可执行、可验证、可规模化复制。",
+    "value3Title": "客户为本",
+    "value3Desc": "深入理解您的研究目标与组织文化，以协同方式融入团队，而非简单外包。"
+  },
+  "projects": {
+    "title": "代表性项目",
+    "subtitle": "以下三大核心领域体现我们在先进表征、电化学工程及生物分析方面的典型实践与交付能力。",
+    "project1Title": "先进原位表征",
+    "project1Desc": "面向电池、催化剂及功能材料，建立原位分析工作流，在真实工况下解析结构—性能演化关系，交付经质控验证、可用于论文发表的数据包。",
+    "project2Title": "电化学测试与中试工程",
+    "project2Desc": "面向锂电池、燃料电池及电解水（制氢）等电化学体系，整合电芯/电堆性能测试、循环工况协议与中试产线工程设计，构建从台架验证到可重复放大的工程化路径，加速新一代储能与能量转换技术产业化。",
+    "project3Title": "基因组测序与生物分析",
+    "project3Desc": "提供高通量测序、靶向多组学及定制化生物分析检测，输出全程可追溯、质控完备的数据与报告，支撑基础研究、转化医学及注册申报。",
+    "status": "核心领域"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "欢迎告知您的技术需求或合作意向，我们将在一个工作日内予以回复。",
+    "nameLabel": "姓名",
+    "emailLabel": "工作邮箱",
+    "orgLabel": "单位/机构",
+    "messageLabel": "需求描述",
+    "submit": "提交咨询",
+    "infoTitle": "联系方式",
+    "emailLabel": "电子邮箱",
+    "email": "info@sciharbor.tech",
+    "locationLabel": "地址",
+    "locationNetwork": "全球协作网络",
+    "cityBerlin": "柏林",
+    "cityNewYork": "纽约",
+    "cityShanghai": "上海"
+  }
+}

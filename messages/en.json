@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Global Scientific Services Platform",
+      "description": "Empowering Research Without Barriers — SciHarbor delivers characterization, custom instrumentation, pilot-scale engineering, research engineering, global sourcing, and scientific advisory services."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Characterization and testing, custom scientific hardware, pilot-scale scale-up, research engineering, global sourcing, and scientific consulting for institutions and industry worldwide."
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Learn how SciHarbor accelerates innovation with integrated scientific services from laboratory discovery through pilot-scale and commercialization."
+    },
+    "projects": {
+      "title": "Representative Projects",
+      "description": "Flagship practice areas in advanced operando characterization, electrochemical pilot engineering, and genomic bioanalytics."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact SciHarbor to discuss characterization, pilot-scale engineering, bioanalytics, or global research supply needs."
+    }
+  },
+  "brand": {
+    "name": "SciHarbor",
+    "slogan": "Empowering Research Without Barriers"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "projects": "Case Studies",
+    "contact": "Contact",
+    "cta": "Get in Touch"
+  },
+  "footer": {
+    "tagline": "Empowering Research Without Barriers",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "zh": "中文",
+    "fr": "Français",
+    "es": "Español"
+  },
+  "home": {
+    "badge": "Scientific Services Platform",
+    "heroTitle": "Empowering Research Without Barriers",
+    "heroSubtitle": "From materials characterization and custom instrumentation to pilot-scale engineering, global sourcing, and scientific advisory — SciHarbor connects laboratory discovery to scalable outcomes so your team can focus on what matters.",
+    "heroCta": "Our Services",
+    "heroSecondary": "Case Studies",
+    "stats": {
+      "institutions": "Partner Institutions",
+      "projects": "Projects Delivered",
+      "quality": "QC Pass Rate"
+    },
+    "featuresTitle": "End-to-end scientific capabilities",
+    "featuresSubtitle": "Integrated technical support across the research lifecycle — from lab characterization to global supply chains.",
+    "feature1Title": "Characterization & Testing",
+    "feature1Desc": "Advanced analytical testing and standards-aligned reporting to inform R&D decisions and regulatory readiness.",
+    "feature2Title": "Custom Scientific Hardware",
+    "feature2Desc": "Purpose-built instruments and lab systems engineered to your protocols and operating procedures.",
+    "feature3Title": "Pilot-Scale & Scale-Up",
+    "feature3Desc": "Pilot platforms and process scale-up to translate bench-scale results into reproducible, production-ready pathways.",
+    "ctaTitle": "Ready to advance your next breakthrough?",
+    "ctaButton": "Contact Us"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Six integrated practice areas delivering one-stop support — from characterization and custom hardware through pilot-scale engineering, research engineering, and global sourcing.",
+    "service1Title": "Characterization & Testing",
+    "service1Desc": "Advanced materials and product characterization, analytical testing, and validated reporting to support R&D, process optimization, and regulatory compliance.",
+    "service2Title": "Custom Scientific Hardware",
+    "service2Desc": "Design, prototyping, and fabrication of bespoke instruments, fixtures, and laboratory systems aligned with your experimental workflows.",
+    "service3Title": "Pilot-Scale & Scale-Up Solutions",
+    "service3Desc": "Pilot plants, process scale-up, technology transfer, and feasibility studies bridging laboratory discovery to manufacturing.",
+    "service4Title": "Research Engineering Services",
+    "service4Desc": "Embedded or collaborative engineering teams for experiment automation, instrument integration, data acquisition, and research platform deployment.",
+    "service5Title": "Research Supply & Global Sourcing",
+    "service5Desc": "Efficient, compliant procurement of reagents, consumables, and specialized equipment through vetted global supplier networks.",
+    "service6Title": "Scientific Consulting & Translation",
+    "service6Desc": "Expert advisory on study design, literature and patent analysis, plus professional scientific translation for publications and international collaboration."
+  },
+  "about": {
+    "title": "About SciHarbor",
+    "subtitle": "We remove the technical and resource barriers between scientific discovery and real-world impact.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "We believe research should advance without unnecessary obstacles. SciHarbor partners with universities, biopharma companies, and public research institutions to deliver integrated services spanning laboratory work, pilot-scale engineering, and commercialization.",
+    "valuesTitle": "Our Values",
+    "value1Title": "Scientific Rigor",
+    "value1Desc": "Reproducibility, data traceability, and methodological integrity are foundational to every deliverable.",
+    "value2Title": "Engineering Excellence",
+    "value2Desc": "Systematic engineering practices ensure projects are executable, verifiable, and scalable.",
+    "value3Title": "Client Partnership",
+    "value3Desc": "We integrate with your team and research culture through collaboration — not transactional outsourcing."
+  },
+  "projects": {
+    "title": "Representative Projects",
+    "subtitle": "Three flagship practice areas demonstrating our capabilities in advanced characterization, electrochemical engineering, and bioanalytics.",
+    "project1Title": "Advanced Operando Characterization",
+    "project1Desc": "Operando analytical workflows for batteries, catalysts, and functional materials — resolving structure–performance evolution under operating conditions with QC-validated, publication-ready datasets.",
+    "project2Title": "Electrochemical Testing & Pilot-Scale Engineering",
+    "project2Desc": "Integrated electrochemical testing and pilot-line engineering for lithium-ion batteries, fuel cells, and water electrolysis (hydrogen) systems — covering cell/stack performance evaluation, cycling protocols, module validation, and reproducible scale-up from bench to pilot production.",
+    "project3Title": "Genomic Sequencing & Bioanalytical Services",
+    "project3Desc": "High-throughput sequencing, targeted multi-omics, and custom bioanalytical assays — delivering fully traceable, QC-backed results for discovery, translational research, and regulatory submissions.",
+    "status": "Core Focus"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Tell us about your technical needs or partnership interests. We respond within one business day.",
+    "nameLabel": "Full Name",
+    "emailLabel": "Work Email",
+    "orgLabel": "Organization",
+    "messageLabel": "How can we assist you?",
+    "submit": "Submit Inquiry",
+    "infoTitle": "Contact Information",
+    "emailLabel": "Email",
+    "email": "info@sciharbor.tech",
+    "locationLabel": "Location",
+    "locationNetwork": "Global Collaboration Network",
+    "cityBerlin": "Berlin",
+    "cityNewYork": "New York",
+    "cityShanghai": "Shanghai"
+  }
+}

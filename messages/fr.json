@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Plateforme mondiale de services scientifiques",
+      "description": "La recherche sans limites — SciHarbor propose caractérisation, instrumentation sur mesure, ingénierie pilote, ingénierie de recherche, approvisionnement mondial et conseil scientifique."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Caractérisation et essais, matériel scientifique sur mesure, passage à l'échelle pilote, ingénierie de recherche, approvisionnement mondial et conseil scientifique."
+    },
+    "about": {
+      "title": "À propos",
+      "description": "Découvrez comment SciHarbor accélère l'innovation grâce à des services scientifiques intégrés, du laboratoire à l'échelle pilote et à l'industrialisation."
+    },
+    "projects": {
+      "title": "Projets de référence",
+      "description": "Domaines d'excellence en caractérisation operando avancée, ingénierie électrochimique pilote et bioanalyse génomique."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contactez SciHarbor pour discuter de vos besoins en caractérisation, ingénierie pilote, bioanalyse ou approvisionnement mondial."
+    }
+  },
+  "brand": {
+    "name": "SciHarbor",
+    "slogan": "Donner à la recherche les moyens d'avancer sans limites"
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À propos",
+    "projects": "Études de cas",
+    "contact": "Contact",
+    "cta": "Nous contacter"
+  },
+  "footer": {
+    "tagline": "Donner à la recherche les moyens d'avancer sans limites",
+    "company": "Entreprise",
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "rights": "Tous droits réservés."
+  },
+  "language": {
+    "label": "Langue",
+    "en": "English",
+    "zh": "中文",
+    "fr": "Français",
+    "es": "Español"
+  },
+  "home": {
+    "badge": "Plateforme de services scientifiques",
+    "heroTitle": "Donner à la recherche les moyens d'avancer sans limites",
+    "heroSubtitle": "De la caractérisation des matériaux à l'instrumentation sur mesure, l'ingénierie pilote, l'approvisionnement mondial et le conseil scientifique — SciHarbor relie la découverte en laboratoire à des résultats industrialisables.",
+    "heroCta": "Nos services",
+    "heroSecondary": "Études de cas",
+    "stats": {
+      "institutions": "Institutions partenaires",
+      "projects": "Projets livrés",
+      "quality": "Taux de conformité QC"
+    },
+    "featuresTitle": "Capacités scientifiques intégrées",
+    "featuresSubtitle": "Un accompagnement technique sur l'ensemble du cycle de recherche — du laboratoire à l'approvisionnement mondial.",
+    "feature1Title": "Caractérisation et essais",
+    "feature1Desc": "Essais analytiques avancés et rapports conformes aux normes pour éclairer la R&D et la conformité réglementaire.",
+    "feature2Title": "Matériel scientifique sur mesure",
+    "feature2Desc": "Instruments et systèmes de laboratoire conçus selon vos protocoles et modes opératoires.",
+    "feature3Title": "Pilote et passage à l'échelle",
+    "feature3Desc": "Plateformes pilotes et scale-up pour transformer les résultats de paillasse en trajectoires reproductibles et industrialisables.",
+    "ctaTitle": "Prêt à faire avancer votre prochaine percée ?",
+    "ctaButton": "Nous contacter"
+  },
+  "services": {
+    "title": "Nos services",
+    "subtitle": "Six domaines d'activité intégrés pour un accompagnement global — de la caractérisation au matériel sur mesure, en passant par l'ingénierie pilote, l'ingénierie de recherche et l'approvisionnement mondial.",
+    "service1Title": "Caractérisation et essais",
+    "service1Desc": "Caractérisation avancée des matériaux et produits, essais analytiques et rapports validés pour la R&D, l'optimisation des procédés et la conformité réglementaire.",
+    "service2Title": "Matériel scientifique sur mesure",
+    "service2Desc": "Conception, prototypage et fabrication d'instruments, montages et systèmes de laboratoire adaptés à vos flux expérimentaux.",
+    "service3Title": "Solutions pilotes et de passage à l'échelle",
+    "service3Desc": "Installations pilotes, scale-up, transfert technologique et études de faisabilité reliant la découverte en laboratoire à la production.",
+    "service4Title": "Services d'ingénierie de recherche",
+    "service4Desc": "Équipes d'ingénierie intégrées ou en collaboration pour l'automatisation, l'intégration d'instruments, l'acquisition de données et le déploiement de plateformes.",
+    "service5Title": "Approvisionnement en recherche et sourcing mondial",
+    "service5Desc": "Approvisionnement efficace et conforme en réactifs, consommables et équipements spécialisés via des réseaux de fournisseurs vérifiés.",
+    "service6Title": "Conseil scientifique et traduction",
+    "service6Desc": "Conseil en conception d'études, revue de littérature et de brevets, ainsi que traduction scientifique professionnelle pour publications et collaborations internationales."
+  },
+  "about": {
+    "title": "À propos de SciHarbor",
+    "subtitle": "Nous levons les obstacles techniques et logistiques entre la découverte scientifique et son impact réel.",
+    "missionTitle": "Notre mission",
+    "missionDesc": "Nous croyons que la recherche doit progresser sans entraves inutiles. SciHarbor s'associe aux universités, aux entreprises biopharmaceutiques et aux institutions publiques pour offrir des services intégrés couvrant le laboratoire, l'échelle pilote et l'industrialisation.",
+    "valuesTitle": "Nos valeurs",
+    "value1Title": "Rigueur scientifique",
+    "value1Desc": "Reproductibilité, traçabilité des données et intégrité méthodologique fondent chaque livrable.",
+    "value2Title": "Excellence technique",
+    "value2Desc": "Des pratiques d'ingénierie systématiques garantissent des projets exécutables, vérifiables et évolutifs.",
+    "value3Title": "Partenariat client",
+    "value3Desc": "Nous nous intégrons à votre équipe et à votre culture de recherche par la collaboration, et non par une simple sous-traitance."
+  },
+  "projects": {
+    "title": "Projets de référence",
+    "subtitle": "Trois domaines d'excellence illustrant nos capacités en caractérisation avancée, ingénierie électrochimique et bioanalyse.",
+    "project1Title": "Caractérisation operando avancée",
+    "project1Desc": "Workflows analytiques operando pour batteries, catalyseurs et matériaux fonctionnels — résolution de l'évolution structure–performance en conditions réelles, avec jeux de données validés QC et prêts pour publication.",
+    "project2Title": "Tests électrochimiques et ingénierie à l'échelle pilote",
+    "project2Desc": "Tests électrochimiques et ingénierie pilote pour batteries lithium-ion, piles à combustible et électrolyse de l'eau (hydrogène) — évaluation des performances cellule/stack, protocoles de cyclage, validation de modules et scale-up reproductible du banc à la production pilote.",
+    "project3Title": "Séquençage génomique et services bioanalytiques",
+    "project3Desc": "Séquençage haut débit, multi-omique ciblé et essais bioanalytiques sur mesure — résultats entièrement traçables et certifiés QC pour la découverte, la recherche translationnelle et les dossiers réglementaires.",
+    "status": "Domaine clé"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Décrivez vos besoins techniques ou vos projets de collaboration. Nous répondons sous un jour ouvrable.",
+    "nameLabel": "Nom complet",
+    "emailLabel": "E-mail professionnel",
+    "orgLabel": "Organisation",
+    "messageLabel": "Votre demande",
+    "submit": "Envoyer la demande",
+    "infoTitle": "Coordonnées",
+    "emailLabel": "E-mail",
+    "email": "info@sciharbor.tech",
+    "locationLabel": "Localisation",
+    "locationNetwork": "Réseau mondial de collaboration",
+    "cityBerlin": "Berlin",
+    "cityNewYork": "New York",
+    "cityShanghai": "Shanghai"
+  }
+}
