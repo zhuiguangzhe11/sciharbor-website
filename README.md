@@ -66,15 +66,54 @@ npm run build
 npm start
 ```
 
+## Deploy to Vercel (GitHub → Global)
+
+Production build verified locally. Connect GitHub for automatic deploys on every push.
+
+### 1. Import on Vercel
+
+1. Open [vercel.com/new](https://vercel.com/new)
+2. Sign in with **GitHub**
+3. Import **`zhuiguangzhe11/sciharbor-website`**
+4. Vercel auto-detects **Next.js** — keep defaults:
+   - Build Command: `npm run build`
+   - Output: Next.js default
+5. Add environment variables:
+
+   | Name | Value |
+   |------|-------|
+   | `NEXT_PUBLIC_SITE_URL` | `https://sciharbor.tech` (or your Vercel URL until the domain is live) |
+   | `NEXT_PUBLIC_FORMSPREE_FORM_ID` | Your Formspree form ID from `https://formspree.io/f/mvzybwny` |
+
+6. Click **Deploy**
+
+Your site will be live at `https://sciharbor-website.vercel.app` (or similar) within ~2 minutes.
+
+### 2. Custom domain (`sciharbor.tech`)
+
+1. Vercel project → **Settings** → **Domains**
+2. Add `sciharbor.tech` and `www.sciharbor.tech`
+3. At your DNS provider, add the records Vercel shows (usually `A` + `CNAME`)
+4. Update `NEXT_PUBLIC_SITE_URL` to `https://sciharbor.tech` and redeploy
+
+### 3. Continuous deployment
+
+Every `git push` to `main` on GitHub triggers a new Vercel production deployment automatically.
+
+```
+Cursor → git push → GitHub → Vercel build → Global CDN
+```
+
 ## Environment Variables
 
-Create `.env.local` for production:
+Create `.env.local` for local development or mirror the same values in Vercel:
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://your-domain.com
+NEXT_PUBLIC_FORMSPREE_FORM_ID=mvzybwny
 ```
 
-Used for canonical URLs, Open Graph links, and hreflang alternates.
+Used for canonical URLs, Open Graph links, hreflang alternates, and the contact form submission endpoint.
 
 ## Features
 
